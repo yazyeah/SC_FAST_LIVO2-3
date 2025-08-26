@@ -67,14 +67,14 @@ set(pgo_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
-  set(pgo_SOURCE_PREFIX /home/developer/sc_fastlivo2/src/pgo)
-  set(pgo_DEVEL_PREFIX /home/developer/sc_fastlivo2/devel)
+  set(pgo_SOURCE_PREFIX /home/developer/newspace/src/pgo)
+  set(pgo_DEVEL_PREFIX /home/developer/newspace/devel)
   set(pgo_INSTALL_PREFIX "")
   set(pgo_PREFIX ${pgo_DEVEL_PREFIX})
 else()
   set(pgo_SOURCE_PREFIX "")
   set(pgo_DEVEL_PREFIX "")
-  set(pgo_INSTALL_PREFIX /home/developer/sc_fastlivo2/install)
+  set(pgo_INSTALL_PREFIX /home/developer/newspace/install)
   set(pgo_PREFIX ${pgo_INSTALL_PREFIX})
 endif()
 
@@ -154,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/developer/sc_fastlivo2/install/lib;/home/developer/sc_fastlivo2/devel/lib;/opt/ros/noetic/lib)
+    foreach(path /home/developer/newspace/install/lib;/home/developer/sc_fastlivo2/devel/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)
@@ -185,7 +185,7 @@ foreach(t ${pgo_EXPORTED_TARGETS})
   endif()
 endforeach()
 
-set(depends "roscpp;std_msgs;sensor_msgs;nav_msgs;geometry_msgs;visualization_msgs;tf;pcl_ros;pcl_conversions")
+set(depends "roscpp;sensor_msgs;nav_msgs;geometry_msgs;visualization_msgs;tf;pcl_ros;pcl_conversions;cv_bridge;image_transport")
 foreach(depend ${depends})
   string(REPLACE " " ";" depend_list ${depend})
   # the package name of the dependency must be kept in a unique variable so that it is not overwritten in recursive calls

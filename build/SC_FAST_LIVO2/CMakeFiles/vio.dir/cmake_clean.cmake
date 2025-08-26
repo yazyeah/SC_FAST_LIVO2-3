@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/libvio.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/libvio.so"
+  "/home/developer/newspace/devel/lib/libvio.pdb"
+  "/home/developer/newspace/devel/lib/libvio.so"
   "CMakeFiles/vio.dir/src/frame.cpp.o"
   "CMakeFiles/vio.dir/src/vio.cpp.o"
   "CMakeFiles/vio.dir/src/visual_point.cpp.o"

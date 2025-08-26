@@ -4,14 +4,14 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/LIVMapper.cpp" "/home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o"
+  "/home/developer/newspace/src/SC_FAST_LIVO2/src/LIVMapper.cpp" "/home/developer/newspace/build/SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
 # Preprocessor definitions for this target.
 set(CMAKE_TARGET_DEFINITIONS_CXX
   "OMP_EN"
-  "ROOT_DIR=\"/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/\""
+  "ROOT_DIR=\"/home/developer/newspace/src/SC_FAST_LIVO2/\""
   "ROSCONSOLE_BACKEND_LOG4CXX"
   "ROS_BUILD_SHARED_LIBS=1"
   "ROS_PACKAGE_NAME=\"fast_livo\""
@@ -25,9 +25,9 @@ set(CMAKE_TARGET_DEFINITIONS_CXX
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
   "/usr/include/vtk-7.1"
   "/usr/include/freetype2"
-  "/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include"
-  "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include"
-  "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/include"
+  "/home/developer/newspace/src/SC_FAST_LIVO2/include"
+  "/home/developer/newspace/src/rpg_vikit/vikit_common/include"
+  "/home/developer/newspace/src/rpg_vikit/vikit_ros/include"
   "/opt/ros/noetic/include"
   "/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp"
   "/usr/include/opencv4"

@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src
+# Install script for directory: /home/developer/newspace/src
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -49,93 +49,93 @@ endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/_setup_util.py")
+   "/home/developer/newspace/install/_setup_util.py")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE PROGRAM FILES "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/_setup_util.py")
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE PROGRAM FILES "/home/developer/newspace/build/catkin_generated/installspace/_setup_util.py")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/env.sh")
+   "/home/developer/newspace/install/env.sh")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE PROGRAM FILES "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/env.sh")
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE PROGRAM FILES "/home/developer/newspace/build/catkin_generated/installspace/env.sh")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/setup.bash;/home/developer/sc_fastlivo2/install/local_setup.bash")
+   "/home/developer/newspace/install/setup.bash;/home/developer/newspace/install/local_setup.bash")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/setup.bash"
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/local_setup.bash"
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE FILE FILES
+    "/home/developer/newspace/build/catkin_generated/installspace/setup.bash"
+    "/home/developer/newspace/build/catkin_generated/installspace/local_setup.bash"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/setup.sh;/home/developer/sc_fastlivo2/install/local_setup.sh")
+   "/home/developer/newspace/install/setup.sh;/home/developer/newspace/install/local_setup.sh")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/setup.sh"
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/local_setup.sh"
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE FILE FILES
+    "/home/developer/newspace/build/catkin_generated/installspace/setup.sh"
+    "/home/developer/newspace/build/catkin_generated/installspace/local_setup.sh"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/setup.zsh;/home/developer/sc_fastlivo2/install/local_setup.zsh")
+   "/home/developer/newspace/install/setup.zsh;/home/developer/newspace/install/local_setup.zsh")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/setup.zsh"
-    "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/local_setup.zsh"
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE FILE FILES
+    "/home/developer/newspace/build/catkin_generated/installspace/setup.zsh"
+    "/home/developer/newspace/build/catkin_generated/installspace/local_setup.zsh"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   list(APPEND CMAKE_ABSOLUTE_DESTINATION_FILES
-   "/home/developer/sc_fastlivo2/install/.rosinstall")
+   "/home/developer/newspace/install/.rosinstall")
   if(CMAKE_WARN_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(WARNING "ABSOLUTE path INSTALL DESTINATION : ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-file(INSTALL DESTINATION "/home/developer/sc_fastlivo2/install" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/catkin_generated/installspace/.rosinstall")
+file(INSTALL DESTINATION "/home/developer/newspace/install" TYPE FILE FILES "/home/developer/newspace/build/catkin_generated/installspace/.rosinstall")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/developer/sc_fastlivo2/build/gtest/cmake_install.cmake")
-  include("/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/cmake_install.cmake")
-  include("/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_py/cmake_install.cmake")
-  include("/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_ros/cmake_install.cmake")
-  include("/home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/cmake_install.cmake")
-  include("/home/developer/sc_fastlivo2/build/pgo/cmake_install.cmake")
+  include("/home/developer/newspace/build/gtest/cmake_install.cmake")
+  include("/home/developer/newspace/build/rpg_vikit/vikit_common/cmake_install.cmake")
+  include("/home/developer/newspace/build/rpg_vikit/vikit_py/cmake_install.cmake")
+  include("/home/developer/newspace/build/rpg_vikit/vikit_ros/cmake_install.cmake")
+  include("/home/developer/newspace/build/SC_FAST_LIVO2/cmake_install.cmake")
+  include("/home/developer/newspace/build/pgo/cmake_install.cmake")
 
 endif()
 
@@ -147,5 +147,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/developer/sc_fastlivo2/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/developer/newspace/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

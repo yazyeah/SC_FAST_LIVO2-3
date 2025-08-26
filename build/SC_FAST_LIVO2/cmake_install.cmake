@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2
+# Install script for directory: /home/developer/newspace/src/SC_FAST_LIVO2
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,17 +38,17 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livo.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/newspace/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livo.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fast_livo/cmake" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livoConfig.cmake"
-    "/home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livoConfig-version.cmake"
+    "/home/developer/newspace/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livoConfig.cmake"
+    "/home/developer/newspace/build/SC_FAST_LIVO2/catkin_generated/installspace/fast_livoConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fast_livo" TYPE FILE FILES "/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/fast_livo" TYPE FILE FILES "/home/developer/newspace/src/SC_FAST_LIVO2/package.xml")
 endif()
 

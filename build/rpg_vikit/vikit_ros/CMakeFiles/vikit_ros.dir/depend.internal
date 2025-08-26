@@ -4,8 +4,8 @@
 rpg_vikit/vikit_ros/CMakeFiles/vikit_ros.dir/src/output_helper.cpp.o
  /home/developer/catkin_ws/src/Sophus/sophus/se3.h
  /home/developer/catkin_ws/src/Sophus/sophus/so3.h
- /home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/include/vikit/output_helper.h
- /home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/src/output_helper.cpp
+ /home/developer/newspace/src/rpg_vikit/vikit_ros/include/vikit/output_helper.h
+ /home/developer/newspace/src/rpg_vikit/vikit_ros/src/output_helper.cpp
  /opt/ros/noetic/include/geometry_msgs/Point.h
  /opt/ros/noetic/include/geometry_msgs/PointStamped.h
  /opt/ros/noetic/include/geometry_msgs/Pose.h

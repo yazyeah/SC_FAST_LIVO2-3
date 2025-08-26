@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/libvikit_common.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/libvikit_common.so"
+  "/home/developer/newspace/devel/lib/libvikit_common.pdb"
+  "/home/developer/newspace/devel/lib/libvikit_common.so"
   "CMakeFiles/vikit_common.dir/src/atan_camera.cpp.o"
   "CMakeFiles/vikit_common.dir/src/homography.cpp.o"
   "CMakeFiles/vikit_common.dir/src/img_align.cpp.o"

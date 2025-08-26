@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/libvikit_ros.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/libvikit_ros.so"
+  "/home/developer/newspace/devel/lib/libvikit_ros.pdb"
+  "/home/developer/newspace/devel/lib/libvikit_ros.so"
   "CMakeFiles/vikit_ros.dir/src/output_helper.cpp.o"
 )
 

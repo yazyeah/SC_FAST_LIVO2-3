@@ -40,7 +40,7 @@
 
 #include <pcl/point_types.h>
 
-typedef pcl::PointXYZI PointType;
+// typedef pcl::PointXYZI PointType;
 
 inline double rad2deg(double radians)
 {
@@ -52,12 +52,12 @@ inline double deg2rad(double degrees)
   return degrees * M_PI / 180.0;
 }
 
-struct Pose6D {
-  double x;
-  double y;
-  double z;
-  double roll;
-  double pitch;
-  double yaw;
-  uint32_t seq;
-};
+// struct Pose6D {
+//   double x;
+//   double y;
+//   double z;
+//   double roll;
+//   double pitch;
+//   double yaw;
+//   uint32_t seq;
+// };

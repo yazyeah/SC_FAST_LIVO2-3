@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src/rpg_vikit/vikit_py
+# Install script for directory: /home/developer/newspace/src/rpg_vikit/vikit_py
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,21 +38,21 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  include("/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_py/catkin_generated/safe_execute_install.cmake")
+  include("/home/developer/newspace/build/rpg_vikit/vikit_py/catkin_generated/safe_execute_install.cmake")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_py.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/newspace/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_py.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_py/cmake" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_pyConfig.cmake"
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_pyConfig-version.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_pyConfig.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_py/catkin_generated/installspace/vikit_pyConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_py" TYPE FILE FILES "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_py/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_py" TYPE FILE FILES "/home/developer/newspace/src/rpg_vikit/vikit_py/package.xml")
 endif()
 

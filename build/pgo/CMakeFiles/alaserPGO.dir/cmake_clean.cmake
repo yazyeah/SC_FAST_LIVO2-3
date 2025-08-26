@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/pgo/alaserPGO"
-  "/home/developer/sc_fastlivo2/devel/lib/pgo/alaserPGO.pdb"
+  "/home/developer/newspace/devel/lib/pgo/alaserPGO"
+  "/home/developer/newspace/devel/lib/pgo/alaserPGO.pdb"
   "CMakeFiles/alaserPGO.dir/include/scancontext/Scancontext.cpp.o"
   "CMakeFiles/alaserPGO.dir/src/laserPosegraphOptimization.cpp.o"
 )

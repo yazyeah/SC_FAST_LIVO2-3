@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/fast_livo/fastlivo_mapping"
-  "/home/developer/sc_fastlivo2/devel/lib/fast_livo/fastlivo_mapping.pdb"
+  "/home/developer/newspace/devel/lib/fast_livo/fastlivo_mapping"
+  "/home/developer/newspace/devel/lib/fast_livo/fastlivo_mapping.pdb"
   "CMakeFiles/fastlivo_mapping.dir/src/main.cpp.o"
 )
 

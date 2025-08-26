@@ -4,7 +4,7 @@ set(CMAKE_DEPENDS_LANGUAGES
   )
 # The set of files for implicit dependencies of each language:
 set(CMAKE_DEPENDS_CHECK_CXX
-  "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/test/test_camera.cpp" "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/CMakeFiles/test_vk_common_camera.dir/test/test_camera.cpp.o"
+  "/home/developer/newspace/src/rpg_vikit/vikit_common/test/test_camera.cpp" "/home/developer/newspace/build/rpg_vikit/vikit_common/CMakeFiles/test_vk_common_camera.dir/test/test_camera.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")
 
@@ -17,7 +17,7 @@ set(CMAKE_TARGET_DEFINITIONS_CXX
 
 # The include file search paths:
 set(CMAKE_CXX_TARGET_INCLUDE_PATH
-  "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include"
+  "/home/developer/newspace/src/rpg_vikit/vikit_common/include"
   "/usr/include/eigen3"
   "/home/developer/catkin_ws/src/Sophus"
   "/usr/include/opencv4"
@@ -25,7 +25,7 @@ set(CMAKE_CXX_TARGET_INCLUDE_PATH
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
-  "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/CMakeFiles/vikit_common.dir/DependInfo.cmake"
+  "/home/developer/newspace/build/rpg_vikit/vikit_common/CMakeFiles/vikit_common.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

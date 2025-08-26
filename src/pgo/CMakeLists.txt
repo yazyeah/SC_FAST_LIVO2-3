@@ -1,12 +1,11 @@
 cmake_minimum_required(VERSION 3.0.2)
 project(pgo CXX)
 
-# 调试期推荐 Debug + ASan（更容易定位内存越界/双重释放）
-set(CMAKE_BUILD_TYPE Debug)
 set(CMAKE_CXX_STANDARD 14)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_BUILD_TYPE Debug)
 
-# 依赖
+# 只保留必需的 catkin 组件
 find_package(catkin REQUIRED COMPONENTS
   roscpp
   sensor_msgs
@@ -16,18 +15,27 @@ find_package(catkin REQUIRED COMPONENTS
   tf
   pcl_ros
   pcl_conversions
+  cv_bridge
+  image_transport
 )
+
 find_package(Eigen3 REQUIRED)
 find_package(OpenCV REQUIRED)
 find_package(PCL REQUIRED)
-find_package(GTSAM REQUIRED)  # 可能只导出 gtsam 或 GTSAM::gtsam，下面会做兼容
+find_package(GTSAM REQUIRED)
+# Sophus 有些环境是系统库、有些是catkin包，这里先静默找系统库
+find_package(Sophus QUIET)
 
-# 导出给其他包（本包没有消息可留空）
+# ---- 这三行是“可选”的 vikit 家族，找到就用，找不到就算了 ----
+find_package(vikit_common QUIET)
+find_package(vikit_ros QUIET)
+find_package(vikit_cameras QUIET)
+
 catkin_package(
-  CATKIN_DEPENDS roscpp std_msgs sensor_msgs nav_msgs geometry_msgs visualization_msgs tf pcl_ros pcl_conversions
+  CATKIN_DEPENDS roscpp sensor_msgs nav_msgs geometry_msgs visualization_msgs tf
+                 pcl_ros pcl_conversions cv_bridge image_transport
 )
 
-# 头文件目录（只用各包提供的变量，避免手写路径导致 ABI 混淆）
 include_directories(
   include
   ${catkin_INCLUDE_DIRS}
@@ -35,23 +43,26 @@ include_directories(
   ${PCL_INCLUDE_DIRS}
   ${EIGEN3_INCLUDE_DIRS}
   ${GTSAM_INCLUDE_DIRS}
-  ${GTSAM_INCLUDE_DIR}      # 某些旧版本只提供这个变量
+  ${GTSAM_INCLUDE_DIR}
+  ${CMAKE_CURRENT_SOURCE_DIR}/../SC_FAST_LIVO2/include
+  # 可选 vikit 头文件（存在才会生效）
+  ${vikit_common_INCLUDE_DIRS}
+  ${vikit_ros_INCLUDE_DIRS}
+  ${vikit_cameras_INCLUDE_DIRS}
 )
 
-# 可执行文件
 add_executable(alaserPGO
   src/laserPosegraphOptimization.cpp
   include/scancontext/Scancontext.cpp
 )
 
-# 确保生成顺序（即使没消息也安全）
 add_dependencies(alaserPGO ${${PROJECT_NAME}_EXPORTED_TARGETS} ${catkin_EXPORTED_TARGETS})
 
-# 调试期开启 AddressSanitizer（注意不要再叠加 -O3/-march，定位问题更稳）
+# 调试：ASan（发布时可去掉这两行，并换成 -O3）
 target_compile_options(alaserPGO PRIVATE -fsanitize=address -fno-omit-frame-pointer -O1 -g)
 target_link_options(alaserPGO PRIVATE -fsanitize=address)
 
-# ---- GTSAM 目标兼容处理：优先用 GTSAM::gtsam，没有就回退 ----
+# 兼容不同的 GTSAM 目标名
 if (TARGET GTSAM::gtsam)
   set(GTSAM_TARGET GTSAM::gtsam)
 elseif (TARGET gtsam)
@@ -59,10 +70,9 @@ elseif (TARGET gtsam)
 elseif (GTSAM_LIBRARIES)
   set(GTSAM_TARGET ${GTSAM_LIBRARIES})
 else()
-  message(FATAL_ERROR "Found GTSAM but no usable CMake target or library variable")
+  message(FATAL_ERROR "Found GTSAM but no usable target/lib variable")
 endif()
 
-# 链接库（不要手动再加 tbb/pthread，交给 GTSAM/包本身处理）
 target_link_libraries(alaserPGO
   ${GTSAM_TARGET}
   ${catkin_LIBRARIES}
@@ -70,6 +80,27 @@ target_link_libraries(alaserPGO
   ${PCL_LIBRARIES}
 )
 
-# ---- 若定位完问题，改为发布构建，可用下列配置替换上面的 ASan 选项 ----
-# set(CMAKE_BUILD_TYPE Release)
-# target_compile_options(alaserPGO PRIVATE -O3 -march=native)
+# Sophus（找到就链上）
+if (TARGET Sophus::Sophus)
+  target_link_libraries(alaserPGO Sophus::Sophus)
+elseif (TARGET sophus)
+  target_link_libraries(alaserPGO sophus)
+endif()
+
+# vikit 三个包：优先用它们导出的库变量，其次尝试直接链目标（不同仓库导出方式不同）
+foreach(pkg vikit_common vikit_ros vikit_cameras)
+  if (DEFINED ${pkg}_LIBRARIES)
+    target_link_libraries(alaserPGO ${${pkg}_LIBRARIES})
+  endif()
+  if (TARGET ${pkg})
+    target_link_libraries(alaserPGO ${pkg})
+  endif()
+endforeach()
+
+# 这些是你的工作区里可能存在的本地库（存在才链接），避免未定义引用：
+foreach(dep lio laser_mapping vio pre imu_proc imu_processing)
+  if (TARGET ${dep})
+    target_link_libraries(alaserPGO ${dep})
+    add_dependencies(alaserPGO ${dep})
+  endif()
+endforeach()

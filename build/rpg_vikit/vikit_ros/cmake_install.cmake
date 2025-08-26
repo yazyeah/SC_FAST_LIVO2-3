@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros
+# Install script for directory: /home/developer/newspace/src/rpg_vikit/vikit_ros
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,17 +38,17 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_ros.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/newspace/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_ros.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_ros/cmake" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_rosConfig.cmake"
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_rosConfig-version.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_rosConfig.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_ros/catkin_generated/installspace/vikit_rosConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_ros" TYPE FILE FILES "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_ros" TYPE FILE FILES "/home/developer/newspace/src/rpg_vikit/vikit_ros/package.xml")
 endif()
 

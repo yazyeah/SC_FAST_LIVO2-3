@@ -20,20 +20,13 @@ float deg2rad(float degrees)
 }
 
 
-float xy2theta( const float & _x, const float & _y )
-{
-    if ( (_x >= 0) & (_y >= 0)) 
-        return (180/M_PI) * atan(_y / _x);
-
-    if ( (_x < 0) & (_y >= 0)) 
-        return 180 - ( (180/M_PI) * atan(_y / (-_x)) );
-
-    if ( (_x < 0) & (_y < 0)) 
-        return 180 + ( (180/M_PI) * atan(_y / _x) );
-
-    if ( (_x >= 0) & (_y < 0))
-        return 360 - ( (180/M_PI) * atan((-_y) / _x) );
-} // xy2theta
+inline float xy2theta(const float& x, const float& y) {
+  using std::atan2;            // 可选：避免找不到全局atan2
+  float theta = atan2(y, x);   // 先y后x是正确的
+  if (theta < 0.f) theta += 2.f * static_cast<float>(M_PI);
+  return theta;
+}
+ // xy2theta
 
 
 MatrixXd circshift( MatrixXd &_mat, int _num_shift )
@@ -148,52 +141,86 @@ std::pair<double, int> SCManager::distanceBtnScanContext( MatrixXd &_sc1, Matrix
 } // distanceBtnScanContext
 
 
-MatrixXd SCManager::makeScancontext( pcl::PointCloud<SCPointType> & _scan_down )
-{
+
+
+
+
+// 在Scancontext.cpp中实现新函数
+MatrixXd SCManager::makeScancontext(VoxelOctoTree* voxel_map, const Pose6D& current_pose) {
     TicTocV2 t_making_desc;
 
-    int num_pts_scan_down = _scan_down.points.size();
+    // 步骤1：从体素地图提取所有点
+    std::vector<pointWithVar> all_points;
+    voxel_map->collectPoints(all_points); // 调用1.1中的辅助函数
 
-    // main
+    // 步骤2：筛选ROI内的点（基于当前位姿和PC_MAX_RADIUS）
+    std::vector<pointWithVar> roi_points;
+    filterPointsByROI(all_points, current_pose, PC_MAX_RADIUS, roi_points);
+
+    // 步骤3：转换到传感器坐标系并构造SCPointType点云
+    pcl::PointCloud<SCPointType> scan_down = convertToSCPointCloud(roi_points, current_pose);
+
+    // 后续逻辑与原函数一致（基于scan_down计算ScanContext）
+    int num_pts_scan_down = scan_down.points.size();
     const int NO_POINT = -1000;
     MatrixXd desc = NO_POINT * MatrixXd::Ones(PC_NUM_RING, PC_NUM_SECTOR);
 
     SCPointType pt;
-    float azim_angle, azim_range; // wihtin 2d plane
+    float azim_angle, azim_range;
     int ring_idx, sctor_idx;
-    for (int pt_idx = 0; pt_idx < num_pts_scan_down; pt_idx++)
-    {
-        pt.x = _scan_down.points[pt_idx].x; 
-        pt.y = _scan_down.points[pt_idx].y;
-        pt.z = _scan_down.points[pt_idx].z + LIDAR_HEIGHT; // naive adding is ok (all points should be > 0).
+    for (int pt_idx = 0; pt_idx < num_pts_scan_down; pt_idx++) {
+        pt = scan_down.points[pt_idx];
+        pt.z += LIDAR_HEIGHT; // 原逻辑：补偿雷达高度
 
-        // xyz to ring, sector
         azim_range = sqrt(pt.x * pt.x + pt.y * pt.y);
         azim_angle = xy2theta(pt.x, pt.y);
 
-        // if range is out of roi, pass
-        if( azim_range > PC_MAX_RADIUS )
+        if (azim_range > PC_MAX_RADIUS)
             continue;
 
-        ring_idx = std::max( std::min( PC_NUM_RING, int(ceil( (azim_range / PC_MAX_RADIUS) * PC_NUM_RING )) ), 1 );
-        sctor_idx = std::max( std::min( PC_NUM_SECTOR, int(ceil( (azim_angle / 360.0) * PC_NUM_SECTOR )) ), 1 );
+        ring_idx = std::max(std::min(PC_NUM_RING, int(ceil((azim_range / PC_MAX_RADIUS) * PC_NUM_RING))), 1);
+        sctor_idx = std::max(std::min(PC_NUM_SECTOR, int(ceil((azim_angle / 360.0) * PC_NUM_SECTOR))), 1);
 
-        // taking maximum z 
-        if ( desc(ring_idx-1, sctor_idx-1) < pt.z ) // -1 means cpp starts from 0
-            desc(ring_idx-1, sctor_idx-1) = pt.z; // update for taking maximum value at that bin
+        if (desc(ring_idx - 1, sctor_idx - 1) < pt.z)
+            desc(ring_idx - 1, sctor_idx - 1) = pt.z;
     }
 
-    // reset no points to zero (for cosine dist later)
-    for ( int row_idx = 0; row_idx < desc.rows(); row_idx++ )
-        for ( int col_idx = 0; col_idx < desc.cols(); col_idx++ )
-            if( desc(row_idx, col_idx) == NO_POINT )
+    // 填充无效点为0
+    for (int row_idx = 0; row_idx < desc.rows(); row_idx++)
+        for (int col_idx = 0; col_idx < desc.cols(); col_idx++)
+            if (desc(row_idx, col_idx) == NO_POINT)
                 desc(row_idx, col_idx) = 0;
 
-    t_making_desc.toc("PolarContext making");
+    t_making_desc.toc("PolarContext making (from voxel map)");
 
+    ROS_INFO("Generated ScanContext from voxel map (points used: %d)", num_pts_scan_down);
     return desc;
 } // SCManager::makeScancontext
 
+
+// 在 Scancontext.cpp 中添加实现（放在 SCManager 的其他成员函数附近）
+pcl::PointCloud<SCPointType> SCManager::convertToSCPointCloud(
+    const std::vector<pointWithVar>& roi_points,
+    const Pose6D& current_pose
+) {
+    pcl::PointCloud<SCPointType> cloud;
+    // 预留空间，避免频繁扩容
+    cloud.reserve(roi_points.size());
+
+    for (const auto& pv : roi_points) {
+        // 调用类内的 worldToSensor 转换到传感器坐标系
+        Eigen::Vector3d pt_s = worldToSensor(pv.point_w, current_pose);
+        
+        SCPointType pt;
+        pt.x = pt_s.x();  // 直接赋值传感器坐标系下的坐标
+        pt.y = pt_s.y();
+        pt.z = pt_s.z();  // 原逻辑中会在 makeScancontext 里加 LIDAR_HEIGHT
+        cloud.push_back(pt);
+    }
+
+    ROS_INFO("Converted %zu voxel points to SCPointCloud (sensor frame)", roi_points.size());
+    return cloud;
+}
 
 MatrixXd SCManager::makeRingkeyFromScancontext( Eigen::MatrixXd &_desc )
 {
@@ -243,21 +270,29 @@ void SCManager::saveScancontextAndKeys( Eigen::MatrixXd _scd )
     polarcontext_invkeys_.push_back( ringkey );
     polarcontext_vkeys_.push_back( sectorkey );
     polarcontext_invkeys_mat_.push_back( polarcontext_invkey_vec );
-} // SCManager::makeAndSaveScancontextAndKeys
+} // SCManager::saveScancontextAndKeys
 
 
-void SCManager::makeAndSaveScancontextAndKeys( pcl::PointCloud<SCPointType> & _scan_down )
-{
-    Eigen::MatrixXd sc = makeScancontext(_scan_down); // v1 
-    Eigen::MatrixXd ringkey = makeRingkeyFromScancontext( sc );
-    Eigen::MatrixXd sectorkey = makeSectorkeyFromScancontext( sc );
-    std::vector<float> polarcontext_invkey_vec = eig2stdvec( ringkey );
+void SCManager::makeAndSaveScancontextAndKeys(VoxelOctoTree* voxel_map, const Pose6D& current_pose) {
+    // 1. 基于体素地图生成扫描上下文（需先实现体素版makeScancontext）
+    Eigen::MatrixXd sc = makeScancontext(voxel_map, current_pose);
 
-    polarcontexts_.push_back( sc ); 
-    polarcontext_invkeys_.push_back( ringkey );
-    polarcontext_vkeys_.push_back( sectorkey );
-    polarcontext_invkeys_mat_.push_back( polarcontext_invkey_vec );
-} // SCManager::makeAndSaveScancontextAndKeys
+    // 2. 生成环密钥和扇区密钥（复用现有逻辑，与数据来源无关）
+    Eigen::MatrixXd ringkey = makeRingkeyFromScancontext(sc);
+    Eigen::MatrixXd sectorkey = makeSectorkeyFromScancontext(sc);
+
+    // 3. 将环密钥转换为向量形式（用于KDTree检索）
+    std::vector<float> polarcontext_invkey_vec = eig2stdvec(ringkey);
+
+    // 4. 存储所有特征至成员变量（与原始点云版本保持数据结构一致）
+    polarcontexts_.push_back(sc);                  // 扫描上下文矩阵
+    polarcontext_invkeys_.push_back(ringkey);      // 环密钥
+    polarcontext_vkeys_.push_back(sectorkey);      // 扇区密钥
+    polarcontext_invkeys_mat_.push_back(polarcontext_invkey_vec);  // 环密钥向量（供KDTree使用）
+
+    // （可选）若需要时间戳，可在此处添加
+    // polarcontexts_timestamp_.push_back(ros::Time::now().toSec());
+}// SCManager::makeAndSaveScancontextAndKeys
 
 void SCManager::setSCdistThres(double _new_thres)
 {
@@ -268,6 +303,44 @@ void SCManager::setMaximumRadius(double _max_r)
 {
     PC_MAX_RADIUS = _max_r;
 } // SCManager::setMaximumRadius
+
+void SCManager::filterPointsByROI(
+    const std::vector<pointWithVar>& in_points,
+    const Pose6D& current_pose,
+    double max_radius,
+    std::vector<pointWithVar>& out_points
+) {
+    // 当前位姿的世界坐标（x, y, z）
+    Eigen::Vector3d current_pos(current_pose.x, current_pose.y, current_pose.z);
+    
+    for (const auto& pv : in_points) {
+        // 计算点到当前位姿的距离
+        Eigen::Vector3d pt_w = pv.point_w;
+        double dist = (pt_w - current_pos).norm();
+        if (dist <= max_radius) { // 在有效范围内
+            out_points.push_back(pv);
+        }
+    }
+}
+
+// 在 Scancontext.cpp 中添加实现（放在 SCManager 的其他成员函数附近）
+Eigen::Vector3d SCManager::worldToSensor(
+    const Eigen::Vector3d& pt_w,
+    const Pose6D& current_pose
+) {
+    // 从 Pose6D 的 rot[9] 构造旋转矩阵（传感器到世界坐标系）
+    Eigen::Matrix3d R;
+    R << current_pose.rot[0], current_pose.rot[1], current_pose.rot[2],
+         current_pose.rot[3], current_pose.rot[4], current_pose.rot[5],
+         current_pose.rot[6], current_pose.rot[7], current_pose.rot[8];
+
+    // 从 Pose6D 的 pos[3] 获取传感器在世界坐标系的位置（平移向量 t）
+    Eigen::Vector3d t(current_pose.pos[0], current_pose.pos[1], current_pose.pos[2]);
+
+    // 世界坐标系到传感器坐标系的转换：pt_s = R^{-1} * (pt_w - t)
+    // 旋转矩阵为正交矩阵，逆等于转置
+    return R.transpose() * (pt_w - t);
+}
 
 std::pair<int, float> SCManager::detectLoopClosureIDBetweenSession (std::vector<float>& _curr_key, Eigen::MatrixXd& _curr_desc)
 {

@@ -4,12 +4,12 @@
 SC_FAST_LIVO2/CMakeFiles/lio.dir/src/voxel_map.cpp.o
  /home/developer/catkin_ws/src/Sophus/sophus/se3.h
  /home/developer/catkin_ws/src/Sophus/sophus/so3.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/common_lib.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/color.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/so3_math.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/types.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/voxel_map.h
- /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/voxel_map.cpp
+ /home/developer/newspace/src/SC_FAST_LIVO2/include/common_lib.h
+ /home/developer/newspace/src/SC_FAST_LIVO2/include/utils/color.h
+ /home/developer/newspace/src/SC_FAST_LIVO2/include/utils/so3_math.h
+ /home/developer/newspace/src/SC_FAST_LIVO2/include/utils/types.h
+ /home/developer/newspace/src/SC_FAST_LIVO2/include/voxel_map.h
+ /home/developer/newspace/src/SC_FAST_LIVO2/src/voxel_map.cpp
  /opt/ros/noetic/include/geometry_msgs/Point.h
  /opt/ros/noetic/include/geometry_msgs/PointStamped.h
  /opt/ros/noetic/include/geometry_msgs/Pose.h

@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common
+# Install script for directory: /home/developer/newspace/src/rpg_vikit/vikit_common
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,17 +38,17 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_common.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/newspace/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_common.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_common/cmake" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_commonConfig.cmake"
-    "/home/developer/sc_fastlivo2/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_commonConfig-version.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_commonConfig.cmake"
+    "/home/developer/newspace/build/rpg_vikit/vikit_common/catkin_generated/installspace/vikit_commonConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_common" TYPE FILE FILES "/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/vikit_common" TYPE FILE FILES "/home/developer/newspace/src/rpg_vikit/vikit_common/package.xml")
 endif()
 

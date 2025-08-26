@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/developer/sc_fastlivo2/src
+CMAKE_SOURCE_DIR = /home/developer/newspace/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/developer/sc_fastlivo2/build
+CMAKE_BINARY_DIR = /home/developer/newspace/build
 
 # Utility rule file for std_srvs_generate_messages_eus.
 
@@ -63,10 +63,10 @@ SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/build: std_srvs_gene
 .PHONY : SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/build
 
 SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/clean:
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/std_srvs_generate_messages_eus.dir/cmake_clean.cmake
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/std_srvs_generate_messages_eus.dir/cmake_clean.cmake
 .PHONY : SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/clean
 
 SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/depend:
-	cd /home/developer/sc_fastlivo2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/sc_fastlivo2/src /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/developer/newspace/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/newspace/src /home/developer/newspace/src/SC_FAST_LIVO2 /home/developer/newspace/build /home/developer/newspace/build/SC_FAST_LIVO2 /home/developer/newspace/build/SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : SC_FAST_LIVO2/CMakeFiles/std_srvs_generate_messages_eus.dir/depend
 

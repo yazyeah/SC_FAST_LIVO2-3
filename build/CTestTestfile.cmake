@@ -1,6 +1,6 @@
 # CMake generated Testfile for 
-# Source directory: /home/developer/sc_fastlivo2/src
-# Build directory: /home/developer/sc_fastlivo2/build
+# Source directory: /home/developer/newspace/src
+# Build directory: /home/developer/newspace/build
 # 
 # This file includes the relevant testing commands required for 
 # testing this directory and lists subdirectories to be tested as well.

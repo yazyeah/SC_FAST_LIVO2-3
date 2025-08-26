@@ -1,8 +1,8 @@
-# Install script for directory: /home/developer/sc_fastlivo2/src/pgo
+# Install script for directory: /home/developer/newspace/src/pgo
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/developer/sc_fastlivo2/install")
+  set(CMAKE_INSTALL_PREFIX "/home/developer/newspace/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -38,17 +38,17 @@ if(NOT DEFINED CMAKE_CROSSCOMPILING)
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/sc_fastlivo2/build/pgo/catkin_generated/installspace/pgo.pc")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/pkgconfig" TYPE FILE FILES "/home/developer/newspace/build/pgo/catkin_generated/installspace/pgo.pc")
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/pgo/cmake" TYPE FILE FILES
-    "/home/developer/sc_fastlivo2/build/pgo/catkin_generated/installspace/pgoConfig.cmake"
-    "/home/developer/sc_fastlivo2/build/pgo/catkin_generated/installspace/pgoConfig-version.cmake"
+    "/home/developer/newspace/build/pgo/catkin_generated/installspace/pgoConfig.cmake"
+    "/home/developer/newspace/build/pgo/catkin_generated/installspace/pgoConfig-version.cmake"
     )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/pgo" TYPE FILE FILES "/home/developer/sc_fastlivo2/src/pgo/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/pgo" TYPE FILE FILES "/home/developer/newspace/src/pgo/package.xml")
 endif()
 

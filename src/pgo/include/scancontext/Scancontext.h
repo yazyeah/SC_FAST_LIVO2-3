@@ -25,6 +25,10 @@
 #include "scancontext/nanoflann.hpp"
 #include "scancontext/KDTreeVectorOfVectorsAdaptor.h"
 #include "aloam_velodyne/tic_toc.h"
+// 引入 SC_FAST_LIVO2 中的类型定义
+#include "voxel_map.h"       // 包含 Voxel、VoxelOctoTree
+#include "utils/types.h"    // 包含 pointWithVar、Pose6D
+#include "common_lib.h"      // 可能包含 PC_MAX_RADIUS 等宏
 
 using namespace Eigen;
 using namespace nanoflann;
@@ -59,7 +63,8 @@ class SCManager
 public: 
     SCManager( ) = default; // reserving data space (of std::vector) could be considered. but the descriptor is lightweight so don't care.
 
-    Eigen::MatrixXd makeScancontext( pcl::PointCloud<SCPointType> & _scan_down );
+    // Eigen::MatrixXd makeScancontext( pcl::PointCloud<SCPointType> & _scan_down );
+    MatrixXd makeScancontext(VoxelOctoTree* voxel_map, const Pose6D& current_pose);
     Eigen::MatrixXd makeRingkeyFromScancontext( Eigen::MatrixXd &_desc );
     Eigen::MatrixXd makeSectorkeyFromScancontext( Eigen::MatrixXd &_desc );
 
@@ -68,7 +73,8 @@ public:
     std::pair<double, int> distanceBtnScanContext ( MatrixXd &_sc1, MatrixXd &_sc2 ); // "D" (eq 6) in the original paper (IROS 18)
 
     // User-side API
-    void makeAndSaveScancontextAndKeys( pcl::PointCloud<SCPointType> & _scan_down );
+    // 在 Scancontext.h 中
+    void makeAndSaveScancontextAndKeys(VoxelOctoTree* voxel_map, const Pose6D& current_pose);
     std::pair<int, float> detectLoopClosureID( void ); // int: nearest node index, float: relative yaw  
 
     // for ltslam 
@@ -119,6 +125,27 @@ public:
 
     bool is_tree_batch_made = false;
     std::unique_ptr<InvKeyTree> polarcontext_tree_batch_;
+
+private:
+    // ... 其他私有成员变量/函数
+    // 声明 ROI 点筛选函数
+    void filterPointsByROI(
+        const std::vector<pointWithVar>& in_points,
+        const Pose6D& current_pose,
+        double max_radius,
+        std::vector<pointWithVar>& out_points
+    );
+
+    Eigen::Vector3d worldToSensor(
+        const Eigen::Vector3d& pt_w,
+        const Pose6D& current_pose
+    );
+
+    pcl::PointCloud<SCPointType> convertToSCPointCloud(
+        const std::vector<pointWithVar>& roi_points,
+        const Pose6D& current_pose
+    );
+
 
 }; // SCManager
 

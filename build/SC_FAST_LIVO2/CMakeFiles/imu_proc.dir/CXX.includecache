@@ -18,11 +18,11 @@ Eigen/StdVector
 Eigen/Geometry
 -
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/IMU_Processing.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/IMU_Processing.h
 Eigen/Eigen
 -
 common_lib.h
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/common_lib.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/common_lib.h
 condition_variable
 -
 nav_msgs/Odometry.h
@@ -32,7 +32,7 @@ utils/so3_math.h
 fstream
 -
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/common_lib.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/common_lib.h
 utils/so3_math.h
 -
 utils/types.h
@@ -48,15 +48,15 @@ sophus/se3.h
 tf/transform_broadcaster.h
 -
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/color.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/utils/color.h
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/so3_math.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/utils/so3_math.h
 Eigen/Core
 -
 math.h
 -
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/include/utils/types.h
+/home/developer/newspace/src/SC_FAST_LIVO2/include/utils/types.h
 Eigen/Eigen
 -
 pcl/point_cloud.h
@@ -64,9 +64,9 @@ pcl/point_cloud.h
 pcl/point_types.h
 -
 
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/IMU_Processing.cpp
+/home/developer/newspace/src/SC_FAST_LIVO2/src/IMU_Processing.cpp
 IMU_Processing.h
-/home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/IMU_Processing.h
+/home/developer/newspace/src/SC_FAST_LIVO2/src/IMU_Processing.h
 
 /opt/ros/noetic/include/geometry_msgs/Point.h
 string

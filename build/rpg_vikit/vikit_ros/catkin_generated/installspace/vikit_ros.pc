@@ -1,4 +1,4 @@
-prefix=/home/developer/sc_fastlivo2/install
+prefix=/home/developer/newspace/install
 
 Name: vikit_ros
 Description: Description of vikit_ros

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/developer/sc_fastlivo2/src
+CMAKE_SOURCE_DIR = /home/developer/newspace/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/developer/sc_fastlivo2/build
+CMAKE_BINARY_DIR = /home/developer/newspace/build
 
 # Include any dependencies generated for this target.
 include SC_FAST_LIVO2/CMakeFiles/vio.dir/depend.make
@@ -58,43 +58,43 @@ include SC_FAST_LIVO2/CMakeFiles/vio.dir/progress.make
 include SC_FAST_LIVO2/CMakeFiles/vio.dir/flags.make
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o: SC_FAST_LIVO2/CMakeFiles/vio.dir/flags.make
-SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o: /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/vio.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/vio.cpp.o -c /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/vio.cpp
+SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o: /home/developer/newspace/src/SC_FAST_LIVO2/src/vio.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/vio.cpp.o -c /home/developer/newspace/src/SC_FAST_LIVO2/src/vio.cpp
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/vio.dir/src/vio.cpp.i"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/vio.cpp > CMakeFiles/vio.dir/src/vio.cpp.i
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/newspace/src/SC_FAST_LIVO2/src/vio.cpp > CMakeFiles/vio.dir/src/vio.cpp.i
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/vio.dir/src/vio.cpp.s"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/vio.cpp -o CMakeFiles/vio.dir/src/vio.cpp.s
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/newspace/src/SC_FAST_LIVO2/src/vio.cpp -o CMakeFiles/vio.dir/src/vio.cpp.s
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o: SC_FAST_LIVO2/CMakeFiles/vio.dir/flags.make
-SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o: /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/frame.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/frame.cpp.o -c /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/frame.cpp
+SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o: /home/developer/newspace/src/SC_FAST_LIVO2/src/frame.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/frame.cpp.o -c /home/developer/newspace/src/SC_FAST_LIVO2/src/frame.cpp
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/vio.dir/src/frame.cpp.i"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/frame.cpp > CMakeFiles/vio.dir/src/frame.cpp.i
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/newspace/src/SC_FAST_LIVO2/src/frame.cpp > CMakeFiles/vio.dir/src/frame.cpp.i
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/vio.dir/src/frame.cpp.s"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/frame.cpp -o CMakeFiles/vio.dir/src/frame.cpp.s
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/newspace/src/SC_FAST_LIVO2/src/frame.cpp -o CMakeFiles/vio.dir/src/frame.cpp.s
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o: SC_FAST_LIVO2/CMakeFiles/vio.dir/flags.make
-SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o: /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/visual_point.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/visual_point.cpp.o -c /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/visual_point.cpp
+SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o: /home/developer/newspace/src/SC_FAST_LIVO2/src/visual_point.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/vio.dir/src/visual_point.cpp.o -c /home/developer/newspace/src/SC_FAST_LIVO2/src/visual_point.cpp
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/vio.dir/src/visual_point.cpp.i"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/visual_point.cpp > CMakeFiles/vio.dir/src/visual_point.cpp.i
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/newspace/src/SC_FAST_LIVO2/src/visual_point.cpp > CMakeFiles/vio.dir/src/visual_point.cpp.i
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/vio.dir/src/visual_point.cpp.s"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/visual_point.cpp -o CMakeFiles/vio.dir/src/visual_point.cpp.s
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/newspace/src/SC_FAST_LIVO2/src/visual_point.cpp -o CMakeFiles/vio.dir/src/visual_point.cpp.s
 
 # Object files for target vio
 vio_OBJECTS = \
@@ -105,24 +105,24 @@ vio_OBJECTS = \
 # External object files for target vio
 vio_EXTERNAL_OBJECTS =
 
-/home/developer/sc_fastlivo2/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o
-/home/developer/sc_fastlivo2/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o
-/home/developer/sc_fastlivo2/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o
-/home/developer/sc_fastlivo2/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/build.make
-/home/developer/sc_fastlivo2/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX shared library /home/developer/sc_fastlivo2/devel/lib/libvio.so"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/vio.dir/link.txt --verbose=$(VERBOSE)
+/home/developer/newspace/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/vio.cpp.o
+/home/developer/newspace/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/frame.cpp.o
+/home/developer/newspace/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/src/visual_point.cpp.o
+/home/developer/newspace/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/build.make
+/home/developer/newspace/devel/lib/libvio.so: SC_FAST_LIVO2/CMakeFiles/vio.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX shared library /home/developer/newspace/devel/lib/libvio.so"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/vio.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-SC_FAST_LIVO2/CMakeFiles/vio.dir/build: /home/developer/sc_fastlivo2/devel/lib/libvio.so
+SC_FAST_LIVO2/CMakeFiles/vio.dir/build: /home/developer/newspace/devel/lib/libvio.so
 
 .PHONY : SC_FAST_LIVO2/CMakeFiles/vio.dir/build
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/clean:
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/vio.dir/cmake_clean.cmake
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/vio.dir/cmake_clean.cmake
 .PHONY : SC_FAST_LIVO2/CMakeFiles/vio.dir/clean
 
 SC_FAST_LIVO2/CMakeFiles/vio.dir/depend:
-	cd /home/developer/sc_fastlivo2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/sc_fastlivo2/src /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/CMakeFiles/vio.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/developer/newspace/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/newspace/src /home/developer/newspace/src/SC_FAST_LIVO2 /home/developer/newspace/build /home/developer/newspace/build/SC_FAST_LIVO2 /home/developer/newspace/build/SC_FAST_LIVO2/CMakeFiles/vio.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : SC_FAST_LIVO2/CMakeFiles/vio.dir/depend
 

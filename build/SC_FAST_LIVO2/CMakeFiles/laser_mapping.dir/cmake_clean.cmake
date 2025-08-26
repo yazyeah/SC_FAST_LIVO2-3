@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so"
+  "/home/developer/newspace/devel/lib/liblaser_mapping.pdb"
+  "/home/developer/newspace/devel/lib/liblaser_mapping.so"
   "CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o"
 )
 

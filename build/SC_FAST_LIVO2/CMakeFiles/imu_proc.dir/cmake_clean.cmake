@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/libimu_proc.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/libimu_proc.so"
+  "/home/developer/newspace/devel/lib/libimu_proc.pdb"
+  "/home/developer/newspace/devel/lib/libimu_proc.so"
   "CMakeFiles/imu_proc.dir/src/IMU_Processing.cpp.o"
 )
 

@@ -1,4 +1,4 @@
-prefix=/home/developer/sc_fastlivo2/devel
+prefix=/home/developer/newspace/devel
 
 Name: vikit_py
 Description: Description of vikit_py

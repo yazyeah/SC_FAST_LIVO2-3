@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/developer/sc_fastlivo2/src
+CMAKE_SOURCE_DIR = /home/developer/newspace/src
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/developer/sc_fastlivo2/build
+CMAKE_BINARY_DIR = /home/developer/newspace/build
 
 # Include any dependencies generated for this target.
 include SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/depend.make
@@ -58,17 +58,17 @@ include SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/progress.make
 include SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/flags.make
 
 SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/flags.make
-SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o: /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/LIVMapper.cpp
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o -c /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/LIVMapper.cpp
+SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o: /home/developer/newspace/src/SC_FAST_LIVO2/src/LIVMapper.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o -c /home/developer/newspace/src/SC_FAST_LIVO2/src/LIVMapper.cpp
 
 SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.i"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/LIVMapper.cpp > CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.i
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/developer/newspace/src/SC_FAST_LIVO2/src/LIVMapper.cpp > CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.i
 
 SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.s"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2/src/LIVMapper.cpp -o CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.s
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/developer/newspace/src/SC_FAST_LIVO2/src/LIVMapper.cpp -o CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.s
 
 # Object files for target laser_mapping
 laser_mapping_OBJECTS = \
@@ -77,22 +77,22 @@ laser_mapping_OBJECTS = \
 # External object files for target laser_mapping
 laser_mapping_EXTERNAL_OBJECTS =
 
-/home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o
-/home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/build.make
-/home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/developer/sc_fastlivo2/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library /home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so"
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/laser_mapping.dir/link.txt --verbose=$(VERBOSE)
+/home/developer/newspace/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/src/LIVMapper.cpp.o
+/home/developer/newspace/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/build.make
+/home/developer/newspace/devel/lib/liblaser_mapping.so: SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/link.txt
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/developer/newspace/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX shared library /home/developer/newspace/devel/lib/liblaser_mapping.so"
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/laser_mapping.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
-SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/build: /home/developer/sc_fastlivo2/devel/lib/liblaser_mapping.so
+SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/build: /home/developer/newspace/devel/lib/liblaser_mapping.so
 
 .PHONY : SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/build
 
 SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/clean:
-	cd /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/laser_mapping.dir/cmake_clean.cmake
+	cd /home/developer/newspace/build/SC_FAST_LIVO2 && $(CMAKE_COMMAND) -P CMakeFiles/laser_mapping.dir/cmake_clean.cmake
 .PHONY : SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/clean
 
 SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/depend:
-	cd /home/developer/sc_fastlivo2/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/sc_fastlivo2/src /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2 /home/developer/sc_fastlivo2/build/SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/developer/newspace/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/developer/newspace/src /home/developer/newspace/src/SC_FAST_LIVO2 /home/developer/newspace/build /home/developer/newspace/build/SC_FAST_LIVO2 /home/developer/newspace/build/SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : SC_FAST_LIVO2/CMakeFiles/laser_mapping.dir/depend
 

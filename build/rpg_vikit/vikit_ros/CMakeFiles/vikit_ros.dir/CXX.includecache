@@ -18,7 +18,7 @@ Eigen/StdVector
 Eigen/Geometry
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/include/vikit/output_helper.h
+/home/developer/newspace/src/rpg_vikit/vikit_ros/include/vikit/output_helper.h
 string
 -
 ros/ros.h
@@ -30,7 +30,7 @@ sophus/se3.h
 tf/transform_broadcaster.h
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_ros/src/output_helper.cpp
+/home/developer/newspace/src/rpg_vikit/vikit_ros/src/output_helper.cpp
 vikit/output_helper.h
 -
 visualization_msgs/Marker.h

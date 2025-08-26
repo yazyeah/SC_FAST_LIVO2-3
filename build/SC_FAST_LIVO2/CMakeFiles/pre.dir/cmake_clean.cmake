@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/libpre.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/libpre.so"
+  "/home/developer/newspace/devel/lib/libpre.pdb"
+  "/home/developer/newspace/devel/lib/libpre.so"
   "CMakeFiles/pre.dir/src/preprocess.cpp.o"
 )
 

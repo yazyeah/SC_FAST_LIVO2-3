@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/developer/sc_fastlivo2/devel/lib/liblio.pdb"
-  "/home/developer/sc_fastlivo2/devel/lib/liblio.so"
+  "/home/developer/newspace/devel/lib/liblio.pdb"
+  "/home/developer/newspace/devel/lib/liblio.so"
   "CMakeFiles/lio.dir/src/voxel_map.cpp.o"
 )
 

@@ -67,14 +67,14 @@ set(fast_livo_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
-  set(fast_livo_SOURCE_PREFIX /home/developer/sc_fastlivo2/src/SC_FAST_LIVO2)
-  set(fast_livo_DEVEL_PREFIX /home/developer/sc_fastlivo2/devel)
+  set(fast_livo_SOURCE_PREFIX /home/developer/newspace/src/SC_FAST_LIVO2)
+  set(fast_livo_DEVEL_PREFIX /home/developer/newspace/devel)
   set(fast_livo_INSTALL_PREFIX "")
   set(fast_livo_PREFIX ${fast_livo_DEVEL_PREFIX})
 else()
   set(fast_livo_SOURCE_PREFIX "")
   set(fast_livo_DEVEL_PREFIX "")
-  set(fast_livo_INSTALL_PREFIX /home/developer/sc_fastlivo2/install)
+  set(fast_livo_INSTALL_PREFIX /home/developer/newspace/install)
   set(fast_livo_PREFIX ${fast_livo_INSTALL_PREFIX})
 endif()
 
@@ -154,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/developer/sc_fastlivo2/install/lib;/home/developer/sc_fastlivo2/devel/lib;/opt/ros/noetic/lib)
+    foreach(path /home/developer/newspace/install/lib;/home/developer/sc_fastlivo2/devel/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)

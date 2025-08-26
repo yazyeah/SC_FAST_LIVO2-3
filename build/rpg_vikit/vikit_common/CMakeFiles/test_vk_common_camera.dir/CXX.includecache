@@ -18,11 +18,11 @@ Eigen/StdVector
 Eigen/Geometry
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/abstract_camera.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/abstract_camera.h
 Eigen/Core
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/atan_camera.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/atan_camera.h
 stdlib.h
 -
 string
@@ -34,7 +34,7 @@ vikit/abstract_camera.h
 vikit/math_utils.h
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/math_utils.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/math_utils.h
 Eigen/Core
 -
 Eigen/StdVector
@@ -42,7 +42,7 @@ Eigen/StdVector
 sophus/se3.h
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/pinhole_camera.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/pinhole_camera.h
 stdlib.h
 -
 string
@@ -54,13 +54,13 @@ vikit/abstract_camera.h
 opencv2/opencv.hpp
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/sample.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/sample.h
 random
 -
 chrono
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/include/vikit/timer.h
+/home/developer/newspace/src/rpg_vikit/vikit_common/include/vikit/timer.h
 sys/time.h
 -
 stdio.h
@@ -68,7 +68,7 @@ stdio.h
 unistd.h
 -
 
-/home/developer/sc_fastlivo2/src/rpg_vikit/vikit_common/test/test_camera.cpp
+/home/developer/newspace/src/rpg_vikit/vikit_common/test/test_camera.cpp
 string
 -
 stdint.h
